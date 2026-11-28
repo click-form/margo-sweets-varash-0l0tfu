@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — Margo Sweets Вараш</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Margo Sweets</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" class="active" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="menu-toggle" aria-label="Відкрити меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="menu_page_title">Наше меню</h1>
+                <p data-i18n="menu_page_subtitle">Свіжі десерти, солодощі та гарячі напої</p>
+            </div>
+        </section>
+
+        <section class="menu-section section-padding">
+            <div class="container">
+                <div class="menu-grid">
+                    <div class="menu-category">
+                        <h2 data-i18n="category_drinks">Напої</h2>
+                        <ul class="menu-items-list">
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_cappuccino">Капучино</span>
+                                <span class="item-price">55 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_latte">Лате</span>
+                                <span class="item-price">60 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h2 data-i18n="category_desserts">Десерти та солодощі</h2>
+                        <ul class="menu-items-list">
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_cup_dessert">Десерт у стаканчику</span>
+                                <span class="item-price">85 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_macaron">Макарон</span>
+                                <span class="item-price">35 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>Margo Sweets</h3>
+                <p data-i18n="footer_desc">Затишна кондитерська та кав'ярня у Вараші.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p>Пн-Нд: 09:00 - 20:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p>мікрорайон Будівельників, 3, Вараш</p>
+                <p>Тел: <a href="tel:+380976641106">+380 97 664 1106</a></p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/margo_sweets_varash/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.google.com/maps/place/Margo+Sweets/@51.3195,25.8331,17z" target="_blank" rel="noopener">Google Maps</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Margo Sweets. <span data-i18n="all_rights">Всі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
